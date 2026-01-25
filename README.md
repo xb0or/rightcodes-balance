@@ -13,23 +13,6 @@
 - Key 服务端加密存储（支持批量添加；列表仅展示末尾 4 位用于区分）
 - 默认公开访问查询页（无需登录）
 
-## 最小仓库上传（仅 2 个文件）
-
-如果你希望仓库保持极简，只提交以下两个文件即可：
-
-- `main.ts`
-- `README.md`
-
-示例（只把这两个文件加入 Git）：
-
-```bash
-git init
-git add main.ts README.md
-git commit -m "chore: init"
-```
-
-> 说明：本地目录里可能还会有 `deno.json`、`.tmp-deno/`、`helloagents/` 等文件/目录，它们不是部署所必需的。
-
 ## 快速开始（部署到 Deno Deploy）
 
 > 单文件版本：`main.ts` 已包含页面 + API + 加密存储逻辑，可直接用于 Deno Deploy（无需本地文件 import）。
