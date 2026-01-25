@@ -16,6 +16,7 @@
 
 ### Project ###
 /deno.json
+/1
 /.tmp-deno/
 /.gh-bootstrap-cache/
 helloagents/
