@@ -15,6 +15,7 @@
 # End of https://www.toptal.com/developers/gitignore/api/deno
 
 ### Project ###
+/deno.json
 /.tmp-deno/
 /.gh-bootstrap-cache/
 helloagents/
