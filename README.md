@@ -1,5 +1,7 @@
 # right.codes 余额查询（Deno Deploy）
 
+[![License: MIT-ODS-1.0](https://img.shields.io/badge/License-MIT--ODS--1.0-4D6BFE?style=flat)](./LICENSE)
+
 一个可部署到 `https://dash.deno.com/` 的网页工具：批量查询 `right.codes` API Key 的余额/额度信息，并在服务端加密保存 Key（不提供明文导出接口）。
 
 [![一键部署到 Deno Deploy](https://img.shields.io/badge/Deno%20Deploy-%E4%B8%80%E9%94%AE%E9%83%A8%E7%BD%B2-0b1220?style=for-the-badge&logo=deno&logoColor=white)](https://dash.deno.com/new?url=https://github.com/xb0or/rightcodes-balance)
@@ -64,3 +66,7 @@ deno lint
 ---
 
 最后校对：2026-01-25
+
+## 许可证
+
+本项目采用 [MIT-ODS-1.0](./LICENSE)（MIT Only DeepSeek License）发布，完整条款见 [LICENSE](./LICENSE)，中文参考译文见 [LICENSE.zh-CN.md](./LICENSE.zh-CN.md)。
